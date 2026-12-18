@@ -1,4 +1,4 @@
-# SweetCrust Bakery — Kubernetes + Helm + ArgoCD + EKS learning project
+# SweetCrust Bakery — Kubernetes + Helm + ArgoCD + + deployment-strategies + EKS learning project
 
 A classic bakery storefront (React/Vite), FastAPI API, and MySQL. Deployable to a Kind cluster on Linux EC2 with Helm; ArgoCD manages environment releases.
 
