@@ -1,4 +1,4 @@
-# Deployment strategy lab
+# Deployment strategy lab in EKS
 
 All examples are learning manifests in namespace `bakery-strategy`. The demo uses the project's frontend/backend image names and tags. For EKS, change image references to ECR URIs. The ingress examples require ingress-nginx.
 
